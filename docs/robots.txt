@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kimiyashar.github.io/hermes-hues/sitemap.xml
